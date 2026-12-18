@@ -1,0 +1,82 @@
+{
+  "n_samples": 2000,
+  "n_train": 1600,
+  "n_test": 400,
+  "target_mean": 158.04925,
+  "target_std": 37.6234936319587,
+  "target_min": 42.5,
+  "target_max": 273.6,
+  "features": {
+    "grain_size_um": [
+      5.01,
+      199.57
+    ],
+    "mg_wt_pct": [
+      0.003,
+      4.999
+    ],
+    "cold_work_pct": [
+      0.01,
+      39.99
+    ],
+    "test_temp_C": [
+      20.1,
+      200.0
+    ]
+  },
+  "noise_floor_rmse": 6.825607722447222,
+  "models": {
+    "Linear regression": {
+      "cv_r2_mean": 0.9238566026342176,
+      "cv_r2_std": 0.010182060557380877,
+      "test_r2": 0.9281607867195489,
+      "test_rmse": 10.273572814198886,
+      "test_mae": 8.052644159674616
+    },
+    "Random forest": {
+      "cv_r2_mean": 0.9458573323441033,
+      "cv_r2_std": 0.008113371211797154,
+      "test_r2": 0.9518743687728993,
+      "test_rmse": 8.408701561631412,
+      "test_mae": 6.776219400532334
+    },
+    "Neural network (MLP)": {
+      "cv_r2_mean": 0.9567683917322309,
+      "cv_r2_std": 0.00602469726268051,
+      "test_r2": 0.9674240810699314,
+      "test_rmse": 6.918135393724982,
+      "test_mae": 5.4992615955849224
+    }
+  },
+  "best_model": "Neural network (MLP)",
+  "importance": {
+    "features": [
+      "grain_size_um",
+      "mg_wt_pct",
+      "cold_work_pct",
+      "test_temp_C"
+    ],
+    "mean": [
+      0.07908913200975043,
+      0.8403313719743769,
+      0.813087203811388,
+      0.09001640657923016
+    ],
+    "std": [
+      0.005485429123119143,
+      0.035254396497023305,
+      0.042543281791824865,
+      0.006729958073537798
+    ]
+  },
+  "hall_petch_mean_abs_error": {
+    "Linear regression": 7.1797457474487665,
+    "Random forest": 2.388363205402497,
+    "Neural network (MLP)": 1.7999343172979
+  },
+  "hall_petch_fixed_inputs": {
+    "mg_wt_pct": 2.4395,
+    "cold_work_pct": 19.685000000000002,
+    "test_temp_C": 111.7
+  }
+}
